@@ -1,0 +1,39 @@
+GitHub'a Yükleme Komutları
+==========================
+
+1. GitHub'da yeni repo oluşturduktan sonra:
+   https://github.com/new
+
+2. Aşağıdaki komutları terminalinizde çalıştırın:
+   (KULLANICI_ADINIZ ve REPO_ADI kısımlarını değiştirin!)
+
+# Remote repository ekle
+git remote add origin https://github.com/KULLANICI_ADINIZ/REPO_ADI.git
+
+# Branch'i main olarak değiştir (opsiyonel)
+git branch -M main
+
+# Kodu GitHub'a push et
+git push -u origin main
+
+
+SSH kullanmak isterseniz (önerilir):
+====================================
+git remote add origin git@github.com:KULLANICI_ADINIZ/REPO_ADI.git
+git branch -M main
+git push -u origin main
+
+
+Repo Bilgileri:
+===============
+✅ Git deposu başlatıldı
+✅ .gitignore oluşturuldu
+✅ İlk commit yapıldı (30 dosya)
+✅ README.md ve ARCHITECTURE.md hazır
+✅ Postman ekran görüntüleri eklendi
+
+Sonraki Push İşlemleri İçin:
+============================
+git add .
+git commit -m "Commit mesajınız"
+git push
