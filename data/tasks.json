@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "title": "Login API geliştir",
+        "description": "Kullanıcı giriş sistemini oluştur",
+        "assignee": "Musa",
+        "priority": "high",
+        "status": "completed",
+        "createdAt": "2026-12-02T17:14:39.306Z",
+        "updatedAt": "2026-12-02T19:13:03.345Z"
+    },
+    {
+        "id": 2,
+        "title": "sabotaj",
+        "description": "db yi yok et",
+        "assignee": "nejb",
+        "priority": "high",
+        "status": "pending",
+        "createdAt": "2026-12-02T17:14:39.306Z",
+        "updatedAt": null
+    },
+    {
+        "id": 3,
+        "title": "Login API geliştir",
+        "description": "Kullanıcı giriş sistemini oluştur",
+        "assignee": "Musa",
+        "priority": "high",
+        "status": "pending",
+        "createdAt": "2026-12-02T19:10:52.986Z",
+        "updatedAt": null
+    },
+    {
+        "id": 4,
+        "title": "Validation testi",
+        "description": "Middleware kontrolü",
+        "assignee": "Musa",
+        "priority": "high",
+        "status": "pending",
+        "createdAt": "2026-12-02T19:12:36.560Z",
+        "updatedAt": null
+    },
+    {
+        "id": 5,
+        "title": "Login API geliştir",
+        "description": "Kullanıcı giriş sistemi",
+        "assignee": "Musa",
+        "priority": "high",
+        "status": "pending",
+        "createdAt": "2026-12-02T19:51:12.835Z",
+        "updatedAt": null
+    },
+    {
+        "id": 6,
+        "title": "Frontend tasarımı",
+        "description": "Dashboard arayüzü",
+        "assignee": "Ahmet",
+        "priority": "medium",
+        "status": "pending",
+        "createdAt": "2026-12-02T19:51:21.245Z",
+        "updatedAt": null
+    },
+    {
+        "id": 7,
+        "title": "Veritabanı kurulumu",
+        "description": "Veri modeli oluşturma",
+        "assignee": "Musa",
+        "priority": "high",
+        "status": "pending",
+        "createdAt": "2026-12-02T19:51:28.265Z",
+        "updatedAt": null
+    },
+    {
+        "id": 8,
+        "title": "Postman testleri",
+        "description": "API endpoint testleri",
+        "assignee": "Ayşe",
+        "priority": "low",
+        "status": "pending",
+        "createdAt": "2026-12-02T19:51:36.035Z",
+        "updatedAt": null
+    },
+    {
+        "id": 9,
+        "title": "Raporlama modülü",
+        "description": "Görev raporlarının hazırlanması",
+        "assignee": "Ahmet",
+        "priority": "high",
+        "status": "pending",
+        "createdAt": "2026-12-02T19:51:42.898Z",
+        "updatedAt": null
+    },
+    {
+        "id": 10,
+        "title": "README hazırlama",
+        "description": "Proje kurulum dokümanı",
+        "assignee": "Ayşe",
+        "priority": "low",
+        "status": "pending",
+        "createdAt": "2026-12-02T19:51:50.146Z",
+        "updatedAt": null
+    },
+    {
+        "id": 11,
+        "title": "README hazırlama",
+        "description": "Proje kurulum dokümanı",
+        "assignee": "Ayşe",
+        "priority": "low",
+        "status": "pending",
+        "createdAt": "2026-12-10T08:32:39.163Z",
+        "updatedAt": null
+    },
+    {
+        "id": 12,
+        "title": "baba işi bitircek",
+        "description": "odev",
+        "assignee": "NejbBABA",
+        "priority": "high",
+        "status": "pending",
+        "createdAt": "2026-12-10T08:51:30.812Z",
+        "updatedAt": null
+    }
+]
