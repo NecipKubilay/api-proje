@@ -45,10 +45,17 @@ npm install
 ```
 
 ### Adım 3: Ortam Değişkenlerini Ayarlayın
-Proje kök dizininde `.env` dosyası oluşturun:
+Proje kök dizininde `.env` dosyası oluşturun (`.env.example` dosyasını kopyalayabilirsiniz):
+```bash
+cp .env.example .env
+```
+
+`.env` dosyası içeriği:
 ```env
 PORT=3000
 ```
+
+⚠️ **GÜVENLİK UYARISI:** `.env` dosyası asla GitHub'a yüklenmemelidir! Bu dosya `.gitignore`'da listelenmiştir.
 
 ### Adım 4: Sunucuyu Başlatın
 
